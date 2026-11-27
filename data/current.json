@@ -76,10 +76,10 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-15T11:35:56Z",
-      "last_checked": "2026-11-20T15:31:48Z",
-      "last_verified": "2026-11-20T15:31:48Z",
+      "last_checked": "2026-11-27T16:44:28Z",
+      "last_verified": "2026-11-27T16:44:28Z",
       "source_verified": {
-        "draft": "2026-11-20T15:31:48Z"
+        "draft": "2026-11-27T16:44:28Z"
       },
       "verified_kinds": [
         "draft"
@@ -176,11 +176,11 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-11-07T13:10:00Z",
-      "last_checked": "2026-11-20T15:31:48Z",
-      "last_verified": "2026-11-20T15:31:48Z",
+      "last_checked": "2026-11-27T16:44:28Z",
+      "last_verified": "2026-11-27T16:44:28Z",
       "source_verified": {
-        "draft": "2026-11-20T15:31:48Z",
-        "rfc": "2026-11-20T15:31:48Z"
+        "draft": "2026-11-27T16:44:28Z",
+        "rfc": "2026-11-27T16:44:28Z"
       },
       "verified_kinds": [
         "draft",
@@ -216,10 +216,10 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-11-20T15:31:48Z",
-      "last_verified": "2026-11-20T15:31:48Z",
+      "last_checked": "2026-11-27T16:44:28Z",
+      "last_verified": "2026-11-27T16:44:28Z",
       "source_verified": {
-        "nist": "2026-11-20T15:31:48Z"
+        "nist": "2026-11-27T16:44:28Z"
       },
       "verified_kinds": [
         "nist"
@@ -254,10 +254,10 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-11-20T15:31:48Z",
-      "last_verified": "2026-11-20T15:31:48Z",
+      "last_checked": "2026-11-27T16:44:28Z",
+      "last_verified": "2026-11-27T16:44:28Z",
       "source_verified": {
-        "nist": "2026-11-20T15:31:48Z"
+        "nist": "2026-11-27T16:44:28Z"
       },
       "verified_kinds": [
         "nist"
@@ -312,10 +312,10 @@
       },
       "first_seen": "2026-10-09T16:51:52Z",
       "last_changed": "2026-10-21T11:56:48Z",
-      "last_checked": "2026-11-20T15:31:48Z",
-      "last_verified": "2026-11-20T15:31:48Z",
+      "last_checked": "2026-11-27T16:44:28Z",
+      "last_verified": "2026-11-27T16:44:28Z",
       "source_verified": {
-        "draft": "2026-11-20T15:31:48Z"
+        "draft": "2026-11-27T16:44:28Z"
       },
       "verified_kinds": [
         "draft"
@@ -412,11 +412,11 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-11-20T15:31:48Z",
-      "last_verified": "2026-11-20T15:31:48Z",
+      "last_checked": "2026-11-27T16:44:28Z",
+      "last_verified": "2026-11-27T16:44:28Z",
       "source_verified": {
-        "draft": "2026-11-20T15:31:48Z",
-        "rfc": "2026-11-20T15:31:48Z"
+        "draft": "2026-11-27T16:44:28Z",
+        "rfc": "2026-11-27T16:44:28Z"
       },
       "verified_kinds": [
         "draft",
@@ -452,10 +452,10 @@
       },
       "first_seen": "2026-10-09T16:51:52Z",
       "last_changed": "2026-10-09T16:51:52Z",
-      "last_checked": "2026-11-20T15:31:48Z",
-      "last_verified": "2026-11-20T15:31:48Z",
+      "last_checked": "2026-11-27T16:44:28Z",
+      "last_verified": "2026-11-27T16:44:28Z",
       "source_verified": {
-        "nist": "2026-11-20T15:31:48Z"
+        "nist": "2026-11-27T16:44:28Z"
       },
       "verified_kinds": [
         "nist"
@@ -552,11 +552,11 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-11-20T15:31:48Z",
-      "last_verified": "2026-11-20T15:31:48Z",
+      "last_checked": "2026-11-27T16:44:28Z",
+      "last_verified": "2026-11-27T16:44:28Z",
       "source_verified": {
-        "draft": "2026-11-20T15:31:48Z",
-        "rfc": "2026-11-20T15:31:48Z"
+        "draft": "2026-11-27T16:44:28Z",
+        "rfc": "2026-11-27T16:44:28Z"
       },
       "verified_kinds": [
         "draft",
@@ -624,10 +624,10 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-11-20T15:31:48Z",
-      "last_checked": "2026-11-20T15:31:48Z",
-      "last_verified": "2026-11-20T15:31:48Z",
+      "last_checked": "2026-11-27T16:44:28Z",
+      "last_verified": "2026-11-27T16:44:28Z",
       "source_verified": {
-        "draft": "2026-11-20T15:31:48Z"
+        "draft": "2026-11-27T16:44:28Z"
       },
       "verified_kinds": [
         "draft"
@@ -724,11 +724,11 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-11-20T15:31:48Z",
-      "last_verified": "2026-11-20T15:31:48Z",
+      "last_checked": "2026-11-27T16:44:28Z",
+      "last_verified": "2026-11-27T16:44:28Z",
       "source_verified": {
-        "draft": "2026-11-20T15:31:48Z",
-        "rfc": "2026-11-20T15:31:48Z"
+        "draft": "2026-11-27T16:44:28Z",
+        "rfc": "2026-11-27T16:44:28Z"
       },
       "verified_kinds": [
         "draft",
@@ -826,11 +826,11 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-11-20T15:31:48Z",
-      "last_verified": "2026-11-20T15:31:48Z",
+      "last_checked": "2026-11-27T16:44:28Z",
+      "last_verified": "2026-11-27T16:44:28Z",
       "source_verified": {
-        "draft": "2026-11-20T15:31:48Z",
-        "rfc": "2026-11-20T15:31:48Z"
+        "draft": "2026-11-27T16:44:28Z",
+        "rfc": "2026-11-27T16:44:28Z"
       },
       "verified_kinds": [
         "draft",
@@ -839,10 +839,10 @@
     }
   },
   "last_run": {
-    "at": "2026-11-20T15:31:48Z",
+    "at": "2026-11-27T16:44:28Z",
     "errors": 0,
     "outcome": "ok"
   },
-  "last_successful_refresh": "2026-11-20T15:31:48Z",
+  "last_successful_refresh": "2026-11-27T16:44:28Z",
   "schema_version": 1
 }
