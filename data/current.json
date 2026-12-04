@@ -3,7 +3,7 @@
     "composite-ml-kem": {
       "check_status": "ok",
       "derived": {
-        "document": "draft-ietf-lamps-pq-composite-kem-23",
+        "document": "draft-ietf-lamps-pq-composite-kem-24",
         "document_url": "https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-kem/",
         "indicator": "in-review",
         "intended_level": "Proposed Standard",
@@ -11,7 +11,7 @@
         "lifecycle_detail": "Stream state: Submitted to IESG for Publication; RFC Editor: In Progress",
         "maturity": "Not applicable",
         "publication": "Internet-Draft",
-        "version": "23",
+        "version": "24",
         "warnings": []
       },
       "errors": [],
@@ -26,7 +26,7 @@
           "replaces": [
             "draft-ounsworth-pq-composite-kem"
           ],
-          "rev": "23",
+          "rev": "24",
           "states": [
             {
               "name": "Active",
@@ -69,17 +69,17 @@
           "title": "Composite ML-KEM for use in X.509 Public Key Infrastructure",
           "url": "https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-kem/",
           "volatile": {
-            "doc_time": "2026-10-28T18:59:15Z",
-            "expires": "2027-04-17T20:54:58Z"
+            "doc_time": "2026-12-04T12:33:24Z",
+            "expires": "2027-06-07T12:33:24Z"
           }
         }
       },
       "first_seen": "2026-10-09T16:37:47Z",
-      "last_changed": "2026-10-15T11:35:56Z",
-      "last_checked": "2026-11-27T16:44:28Z",
-      "last_verified": "2026-11-27T16:44:28Z",
+      "last_changed": "2026-12-04T14:56:21Z",
+      "last_checked": "2026-12-04T14:56:21Z",
+      "last_verified": "2026-12-04T14:56:21Z",
       "source_verified": {
-        "draft": "2026-11-27T16:44:28Z"
+        "draft": "2026-12-04T14:56:21Z"
       },
       "verified_kinds": [
         "draft"
@@ -176,11 +176,11 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-11-07T13:10:00Z",
-      "last_checked": "2026-11-27T16:44:28Z",
-      "last_verified": "2026-11-27T16:44:28Z",
+      "last_checked": "2026-12-04T14:56:21Z",
+      "last_verified": "2026-12-04T14:56:21Z",
       "source_verified": {
-        "draft": "2026-11-27T16:44:28Z",
-        "rfc": "2026-11-27T16:44:28Z"
+        "draft": "2026-12-04T14:56:21Z",
+        "rfc": "2026-12-04T14:56:21Z"
       },
       "verified_kinds": [
         "draft",
@@ -216,10 +216,10 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-11-27T16:44:28Z",
-      "last_verified": "2026-11-27T16:44:28Z",
+      "last_checked": "2026-12-04T14:56:21Z",
+      "last_verified": "2026-12-04T14:56:21Z",
       "source_verified": {
-        "nist": "2026-11-27T16:44:28Z"
+        "nist": "2026-12-04T14:56:21Z"
       },
       "verified_kinds": [
         "nist"
@@ -254,10 +254,10 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-11-27T16:44:28Z",
-      "last_verified": "2026-11-27T16:44:28Z",
+      "last_checked": "2026-12-04T14:56:21Z",
+      "last_verified": "2026-12-04T14:56:21Z",
       "source_verified": {
-        "nist": "2026-11-27T16:44:28Z"
+        "nist": "2026-12-04T14:56:21Z"
       },
       "verified_kinds": [
         "nist"
@@ -312,10 +312,10 @@
       },
       "first_seen": "2026-10-09T16:51:52Z",
       "last_changed": "2026-10-21T11:56:48Z",
-      "last_checked": "2026-11-27T16:44:28Z",
-      "last_verified": "2026-11-27T16:44:28Z",
+      "last_checked": "2026-12-04T14:56:21Z",
+      "last_verified": "2026-12-04T14:56:21Z",
       "source_verified": {
-        "draft": "2026-11-27T16:44:28Z"
+        "draft": "2026-12-04T14:56:21Z"
       },
       "verified_kinds": [
         "draft"
@@ -412,11 +412,11 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-11-27T16:44:28Z",
-      "last_verified": "2026-11-27T16:44:28Z",
+      "last_checked": "2026-12-04T14:56:21Z",
+      "last_verified": "2026-12-04T14:56:21Z",
       "source_verified": {
-        "draft": "2026-11-27T16:44:28Z",
-        "rfc": "2026-11-27T16:44:28Z"
+        "draft": "2026-12-04T14:56:21Z",
+        "rfc": "2026-12-04T14:56:21Z"
       },
       "verified_kinds": [
         "draft",
@@ -452,10 +452,10 @@
       },
       "first_seen": "2026-10-09T16:51:52Z",
       "last_changed": "2026-10-09T16:51:52Z",
-      "last_checked": "2026-11-27T16:44:28Z",
-      "last_verified": "2026-11-27T16:44:28Z",
+      "last_checked": "2026-12-04T14:56:21Z",
+      "last_verified": "2026-12-04T14:56:21Z",
       "source_verified": {
-        "nist": "2026-11-27T16:44:28Z"
+        "nist": "2026-12-04T14:56:21Z"
       },
       "verified_kinds": [
         "nist"
@@ -552,11 +552,11 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-11-27T16:44:28Z",
-      "last_verified": "2026-11-27T16:44:28Z",
+      "last_checked": "2026-12-04T14:56:21Z",
+      "last_verified": "2026-12-04T14:56:21Z",
       "source_verified": {
-        "draft": "2026-11-27T16:44:28Z",
-        "rfc": "2026-11-27T16:44:28Z"
+        "draft": "2026-12-04T14:56:21Z",
+        "rfc": "2026-12-04T14:56:21Z"
       },
       "verified_kinds": [
         "draft",
@@ -570,7 +570,7 @@
         "document_url": "https://datatracker.ietf.org/doc/draft-ietf-cose-sphincs-plus/",
         "indicator": "in-review",
         "intended_level": "Proposed Standard",
-        "lifecycle": "In Last Call",
+        "lifecycle": "Waiting for AD Go-Ahead",
         "lifecycle_detail": "Stream state: Submitted to IESG for Publication",
         "maturity": "Not applicable",
         "publication": "Internet-Draft",
@@ -597,13 +597,13 @@
               "type": "draft"
             },
             {
-              "name": "IANA - Review Needed",
-              "slug": "need-rev",
+              "name": "IANA - Not OK",
+              "slug": "not-ok",
               "type": "draft-iana-review"
             },
             {
-              "name": "In Last Call",
-              "slug": "lc",
+              "name": "Waiting for AD Go-Ahead",
+              "slug": "goaheadw",
               "type": "draft-iesg"
             },
             {
@@ -617,17 +617,17 @@
           "title": "SLH-DSA for JOSE and COSE",
           "url": "https://datatracker.ietf.org/doc/draft-ietf-cose-sphincs-plus/",
           "volatile": {
-            "doc_time": "2026-11-19T17:44:20Z",
+            "doc_time": "2026-12-04T07:13:00Z",
             "expires": "2027-05-23T13:58:23Z"
           }
         }
       },
       "first_seen": "2026-10-09T16:37:47Z",
-      "last_changed": "2026-11-20T15:31:48Z",
-      "last_checked": "2026-11-27T16:44:28Z",
-      "last_verified": "2026-11-27T16:44:28Z",
+      "last_changed": "2026-12-04T14:56:21Z",
+      "last_checked": "2026-12-04T14:56:21Z",
+      "last_verified": "2026-12-04T14:56:21Z",
       "source_verified": {
-        "draft": "2026-11-27T16:44:28Z"
+        "draft": "2026-12-04T14:56:21Z"
       },
       "verified_kinds": [
         "draft"
@@ -724,11 +724,11 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-11-27T16:44:28Z",
-      "last_verified": "2026-11-27T16:44:28Z",
+      "last_checked": "2026-12-04T14:56:21Z",
+      "last_verified": "2026-12-04T14:56:21Z",
       "source_verified": {
-        "draft": "2026-11-27T16:44:28Z",
-        "rfc": "2026-11-27T16:44:28Z"
+        "draft": "2026-12-04T14:56:21Z",
+        "rfc": "2026-12-04T14:56:21Z"
       },
       "verified_kinds": [
         "draft",
@@ -826,11 +826,11 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-11-27T16:44:28Z",
-      "last_verified": "2026-11-27T16:44:28Z",
+      "last_checked": "2026-12-04T14:56:21Z",
+      "last_verified": "2026-12-04T14:56:21Z",
       "source_verified": {
-        "draft": "2026-11-27T16:44:28Z",
-        "rfc": "2026-11-27T16:44:28Z"
+        "draft": "2026-12-04T14:56:21Z",
+        "rfc": "2026-12-04T14:56:21Z"
       },
       "verified_kinds": [
         "draft",
@@ -839,10 +839,10 @@
     }
   },
   "last_run": {
-    "at": "2026-11-27T16:44:28Z",
+    "at": "2026-12-04T14:56:21Z",
     "errors": 0,
     "outcome": "ok"
   },
-  "last_successful_refresh": "2026-11-27T16:44:28Z",
+  "last_successful_refresh": "2026-12-04T14:56:21Z",
   "schema_version": 1
 }
