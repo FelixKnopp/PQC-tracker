@@ -69,17 +69,17 @@
           "title": "Composite ML-KEM for use in X.509 Public Key Infrastructure",
           "url": "https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-kem/",
           "volatile": {
-            "doc_time": "2026-12-04T12:33:24Z",
+            "doc_time": "2026-12-10T22:02:31Z",
             "expires": "2027-06-07T12:33:24Z"
           }
         }
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-12-04T14:56:21Z",
-      "last_checked": "2026-12-08T18:37:48Z",
-      "last_verified": "2026-12-08T18:37:48Z",
+      "last_checked": "2026-12-13T21:46:39Z",
+      "last_verified": "2026-12-13T21:46:39Z",
       "source_verified": {
-        "draft": "2026-12-08T18:37:48Z"
+        "draft": "2026-12-13T21:46:39Z"
       },
       "verified_kinds": [
         "draft"
@@ -176,11 +176,11 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-11-07T13:10:00Z",
-      "last_checked": "2026-12-08T18:37:48Z",
-      "last_verified": "2026-12-08T18:37:48Z",
+      "last_checked": "2026-12-13T21:46:39Z",
+      "last_verified": "2026-12-13T21:46:39Z",
       "source_verified": {
-        "draft": "2026-12-08T18:37:48Z",
-        "rfc": "2026-12-08T18:37:48Z"
+        "draft": "2026-12-13T21:46:39Z",
+        "rfc": "2026-12-13T21:46:39Z"
       },
       "verified_kinds": [
         "draft",
@@ -216,10 +216,10 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-12-08T18:37:48Z",
-      "last_verified": "2026-12-08T18:37:48Z",
+      "last_checked": "2026-12-13T21:46:39Z",
+      "last_verified": "2026-12-13T21:46:39Z",
       "source_verified": {
-        "nist": "2026-12-08T18:37:48Z"
+        "nist": "2026-12-13T21:46:39Z"
       },
       "verified_kinds": [
         "nist"
@@ -254,10 +254,10 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-12-08T18:37:48Z",
-      "last_verified": "2026-12-08T18:37:48Z",
+      "last_checked": "2026-12-13T21:46:39Z",
+      "last_verified": "2026-12-13T21:46:39Z",
       "source_verified": {
-        "nist": "2026-12-08T18:37:48Z"
+        "nist": "2026-12-13T21:46:39Z"
       },
       "verified_kinds": [
         "nist"
@@ -312,10 +312,10 @@
       },
       "first_seen": "2026-10-09T16:51:52Z",
       "last_changed": "2026-10-21T11:56:48Z",
-      "last_checked": "2026-12-08T18:37:48Z",
-      "last_verified": "2026-12-08T18:37:48Z",
+      "last_checked": "2026-12-13T21:46:39Z",
+      "last_verified": "2026-12-13T21:46:39Z",
       "source_verified": {
-        "draft": "2026-12-08T18:37:48Z"
+        "draft": "2026-12-13T21:46:39Z"
       },
       "verified_kinds": [
         "draft"
@@ -412,11 +412,11 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-12-08T18:37:48Z",
-      "last_verified": "2026-12-08T18:37:48Z",
+      "last_checked": "2026-12-13T21:46:39Z",
+      "last_verified": "2026-12-13T21:46:39Z",
       "source_verified": {
-        "draft": "2026-12-08T18:37:48Z",
-        "rfc": "2026-12-08T18:37:48Z"
+        "draft": "2026-12-13T21:46:39Z",
+        "rfc": "2026-12-13T21:46:39Z"
       },
       "verified_kinds": [
         "draft",
@@ -452,10 +452,10 @@
       },
       "first_seen": "2026-10-09T16:51:52Z",
       "last_changed": "2026-10-09T16:51:52Z",
-      "last_checked": "2026-12-08T18:37:48Z",
-      "last_verified": "2026-12-08T18:37:48Z",
+      "last_checked": "2026-12-13T21:46:39Z",
+      "last_verified": "2026-12-13T21:46:39Z",
       "source_verified": {
-        "nist": "2026-12-08T18:37:48Z"
+        "nist": "2026-12-13T21:46:39Z"
       },
       "verified_kinds": [
         "nist"
@@ -552,11 +552,11 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-12-08T18:37:48Z",
-      "last_verified": "2026-12-08T18:37:48Z",
+      "last_checked": "2026-12-13T21:46:39Z",
+      "last_verified": "2026-12-13T21:46:39Z",
       "source_verified": {
-        "draft": "2026-12-08T18:37:48Z",
-        "rfc": "2026-12-08T18:37:48Z"
+        "draft": "2026-12-13T21:46:39Z",
+        "rfc": "2026-12-13T21:46:39Z"
       },
       "verified_kinds": [
         "draft",
@@ -566,7 +566,7 @@
     "slh-dsa-cose": {
       "check_status": "ok",
       "derived": {
-        "document": "draft-ietf-cose-sphincs-plus-11",
+        "document": "draft-ietf-cose-sphincs-plus-12",
         "document_url": "https://datatracker.ietf.org/doc/draft-ietf-cose-sphincs-plus/",
         "indicator": "in-review",
         "intended_level": "Proposed Standard",
@@ -574,7 +574,7 @@
         "lifecycle_detail": "Stream state: Submitted to IESG for Publication",
         "maturity": "Not applicable",
         "publication": "Internet-Draft",
-        "version": "11",
+        "version": "12",
         "warnings": []
       },
       "errors": [],
@@ -589,7 +589,7 @@
           "replaces": [
             "draft-ietf-cose-post-quantum-signatures"
           ],
-          "rev": "11",
+          "rev": "12",
           "states": [
             {
               "name": "Active",
@@ -602,8 +602,8 @@
               "type": "draft-iana-experts"
             },
             {
-              "name": "IANA - Not OK",
-              "slug": "not-ok",
+              "name": "Version Changed - Review Needed",
+              "slug": "changed",
               "type": "draft-iana-review"
             },
             {
@@ -622,17 +622,17 @@
           "title": "SLH-DSA for JOSE and COSE",
           "url": "https://datatracker.ietf.org/doc/draft-ietf-cose-sphincs-plus/",
           "volatile": {
-            "doc_time": "2026-12-07T20:03:08Z",
-            "expires": "2027-05-23T13:58:23Z"
+            "doc_time": "2026-12-13T15:03:25Z",
+            "expires": "2027-06-16T15:03:25Z"
           }
         }
       },
       "first_seen": "2026-10-09T16:37:47Z",
-      "last_changed": "2026-12-07T19:45:06Z",
-      "last_checked": "2026-12-08T18:37:48Z",
-      "last_verified": "2026-12-08T18:37:48Z",
+      "last_changed": "2026-12-13T21:46:39Z",
+      "last_checked": "2026-12-13T21:46:39Z",
+      "last_verified": "2026-12-13T21:46:39Z",
       "source_verified": {
-        "draft": "2026-12-08T18:37:48Z"
+        "draft": "2026-12-13T21:46:39Z"
       },
       "verified_kinds": [
         "draft"
@@ -729,11 +729,11 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-12-08T18:37:48Z",
-      "last_verified": "2026-12-08T18:37:48Z",
+      "last_checked": "2026-12-13T21:46:39Z",
+      "last_verified": "2026-12-13T21:46:39Z",
       "source_verified": {
-        "draft": "2026-12-08T18:37:48Z",
-        "rfc": "2026-12-08T18:37:48Z"
+        "draft": "2026-12-13T21:46:39Z",
+        "rfc": "2026-12-13T21:46:39Z"
       },
       "verified_kinds": [
         "draft",
@@ -831,11 +831,11 @@
       },
       "first_seen": "2026-10-09T16:37:47Z",
       "last_changed": "2026-10-09T16:37:47Z",
-      "last_checked": "2026-12-08T18:37:48Z",
-      "last_verified": "2026-12-08T18:37:48Z",
+      "last_checked": "2026-12-13T21:46:39Z",
+      "last_verified": "2026-12-13T21:46:39Z",
       "source_verified": {
-        "draft": "2026-12-08T18:37:48Z",
-        "rfc": "2026-12-08T18:37:48Z"
+        "draft": "2026-12-13T21:46:39Z",
+        "rfc": "2026-12-13T21:46:39Z"
       },
       "verified_kinds": [
         "draft",
@@ -844,10 +844,10 @@
     }
   },
   "last_run": {
-    "at": "2026-12-08T18:37:48Z",
+    "at": "2026-12-13T21:46:39Z",
     "errors": 0,
     "outcome": "ok"
   },
-  "last_successful_refresh": "2026-12-08T18:37:48Z",
+  "last_successful_refresh": "2026-12-13T21:46:39Z",
   "schema_version": 1
 }
